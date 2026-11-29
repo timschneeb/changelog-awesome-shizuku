@@ -4,6 +4,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Nov 28, 2026
+
+### Power management
+
+*   [ShizuPulse](https://github.com/aianime0012-coder/shizupulse) - Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls. `GPL-3.0`
+
 ## Nov 26, 2026
 
 ### Games
