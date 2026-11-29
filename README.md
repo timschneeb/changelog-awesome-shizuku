@@ -36,6 +36,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [BatteryWatch](https://github.com/FoxSoftware-code/BatteryWatch) - Shows what drains your battery from batterystats, monitors charging (rate, capacity, overheating) and applies reversible fixes; with Shizuku it restricts and force-stops apps directly. No internet permission. `MIT`
 
+## Nov 24, 2026
+
+### Games
+
+*   [FramePulse](https://github.com/hinaaaq/FramePulse) - Non-root real-time FPS monitor, floating HUD, and benchmark recorder using Shizuku. `MIT`
+
 ## Nov 22, 2026
 
 ### Display management
@@ -68,7 +74,7 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 ### AI agents
 
-*   [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) - Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions `MIT`
+*   [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) - Gives any AI agent, on the phone, a computer or the cloud, its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-agent permissions `MIT`
 
 ## Nov 08, 2026
 
