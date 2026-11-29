@@ -10,6 +10,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [ShizuPulse](https://github.com/aianime0012-coder/shizupulse) - Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls. `GPL-3.0`
 
+## Nov 27, 2026
+
+### Communication
+
+*   [Voice SIP Agent](https://github.com/sparkcyf/android-voice-sip-agent) - Turns an Android phone into a cellular-to-SIP gateway: bridges incoming and outgoing calls and their audio to a SIP account or PBX through Shizuku, without root `GPL-2.0`
+
 ## Nov 26, 2026
 
 ### Games
