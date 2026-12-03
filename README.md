@@ -1251,14 +1251,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [DroidOS](https://github.com/Katsuyamaki/DroidOS) ✨ - Tiling window manager, Samsung DEX replacement, popup app launcher `Proprietary`
 
-## Dec 02, 2025
-
-### Miscellaneous content / Flows for [Automate](https://llamalab.com/automate/)
-
-*   [Better Shizuku Starter](https://llamalab.com/automate/community/flows/50863) - Check and automatically start Shizuku **13.6** on key events via wireless debugging with the *free* version of Automate. `MIT`
-*   [Shizuku Keeper](https://llamalab.com/automate/community/flows/51118) - Continuously run Shizuku **13.6** or **ADB** uninterrupted without root, Wi-Fi, or cables via USB debugging with Automate *Premium.* `MIT`
-    *   [Shizuku Keeper Lite](https://llamalab.com/automate/community/flows/51012) - Check Shizuku **13.6** at regular intervals and automatically restart it via wireless debugging with the *free* version of Automate. `MIT`
-
 ## Older than one year
 
 This changelog only contains entries modified within the last year. 
