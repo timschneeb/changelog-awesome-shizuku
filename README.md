@@ -10,6 +10,10 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [Codecobo](https://github.com/myuverr/codecobo) - Customize Bluetooth audio codecs, sample rates, bit depths, channel modes, and LDAC/LHDC quality settings. Save and automatically restore per-device configurations on reconnect, using Shizuku for silent device association. `MPL-2.0`
 
+### File management
+
+*   [Root Files](https://github.com/revdfdev/RootFiles) - Tabbed file manager with root and Shizuku access, archives, network shares and custom themes `GPL-3.0`
+
 ## Dec 02, 2026
 
 ### Privacy
