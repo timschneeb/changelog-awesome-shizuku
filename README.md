@@ -4,6 +4,18 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Dec 04, 2026
+
+### Audio
+
+*   [Codecobo](https://github.com/myuverr/codecobo) - Customize Bluetooth audio codecs, sample rates, bit depths, channel modes, and LDAC/LHDC quality settings. Save and automatically restore per-device configurations on reconnect, using Shizuku for silent device association. `MPL-2.0`
+
+## Dec 02, 2026
+
+### Privacy
+
+*   [TempDeGoogle](https://github.com/aianime0012-coder/TempDeGoogle) - Reversible Graphene-style privacy sandbox: freezes Google packages via Shizuku, blocks Google/telemetry traffic with a local VPN firewall, inspects app trackers, and isolates apps in a Work Profile `MIT`
+
 ## Nov 28, 2026
 
 ### Power management
