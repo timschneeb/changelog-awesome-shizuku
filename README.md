@@ -1261,12 +1261,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [essentials](https://github.com/sameerasw/essentials) ✨ - Essential tools, mods and workarounds for Pixels. Also compatible with other devices `MIT`
 
-## Dec 05, 2025
-
-### Customization
-
-*   [DroidOS](https://github.com/Katsuyamaki/DroidOS) ✨ - Tiling window manager, Samsung DEX replacement, popup app launcher `Proprietary`
-
 ## Older than one year
 
 This changelog only contains entries modified within the last year. 
