@@ -4,6 +4,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Dec 05, 2026
+
+### Audio
+
+*   [Separate App Sound](https://github.com/Ziadzero0/SeparateAppSound) - Route selected apps to Bluetooth, AUX, or USB audio while keeping other apps on the phone speaker, with Phone First mode, per-app volume, and Quick Switcher. `Proprietary`
+
 ## Dec 04, 2026
 
 ### Audio
