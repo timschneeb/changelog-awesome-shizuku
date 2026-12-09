@@ -1257,16 +1257,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [Running Services Monitor](https://play.google.com/store/apps/details?id=me.biplobsd.rsm) - Monitor running services on your Android device `MIT` [(Source code)](https://github.com/biplobsd/running_services_monitor)
 
-## Dec 09, 2025
-
-### AI agents
-
-*   [Operit AI](https://github.com/AAswordman/Operit) - The most powerful AI agent and AI chat software on Android. Can run commands using Shizuku `LGPL-3.0`
-
-### Customization
-
-*   [essentials](https://github.com/sameerasw/essentials) ✨ - Essential tools, mods and workarounds for Pixels. Also compatible with other devices `MIT`
-
 ## Older than one year
 
 This changelog only contains entries modified within the last year. 
