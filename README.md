@@ -1247,16 +1247,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [BatStats](https://github.com/mlm-games/BatStats) - Battery monitor with stats via Shizuku `GPL-3.0`
 
-## Dec 15, 2025
-
-### Customization
-
-*   [Adaptive-Theme](https://play.google.com/store/apps/details?id=dev.lexip.hecate) - Smart dark mode based on ambient light `GPL-3.0` [(Source code)](https://github.com/xLexip/Adaptive-Theme)
-
-### Task manager
-
-*   [Running Services Monitor](https://play.google.com/store/apps/details?id=me.biplobsd.rsm) - Monitor running services on your Android device `MIT` [(Source code)](https://github.com/biplobsd/running_services_monitor)
-
 ## Older than one year
 
 This changelog only contains entries modified within the last year. 
