@@ -1237,16 +1237,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [PixelCarrierSettings](https://github.com/iKirby/PixelCarrierSettings) - Enable VoLTE for carriers in unsupported regions on Pixel devices `GPL-3.0`
 
-## Dec 17, 2025
-
-### Network
-
-*   [FireWall Blocks](https://github.com/shynoiddev/FireWall-Blocks) - Dual-mode firewall: blocks internet access using Shizuku or a standard local VPN interface or both. `MIT`
-
-### Power management
-
-*   [BatStats](https://github.com/mlm-games/BatStats) - Battery monitor with stats via Shizuku `GPL-3.0`
-
 ## Older than one year
 
 This changelog only contains entries modified within the last year. 
