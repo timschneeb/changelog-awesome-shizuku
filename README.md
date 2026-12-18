@@ -20,6 +20,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [GOAT](https://github.com/lab-ok/galaxy-optimization-advanced-tool) - Galaxy Optimization Advanced Tool: matches text size between Fold cover and main screens, per-app scale, locks refresh rate, force dark mode, turns off Doze and GOS, mutes the forced camera shutter, hides status bar icons. Korean/English. `GPL-3.0`
 
+## Dec 06, 2026
+
+### Shizuku implementations
+
+*   [kirizuku](https://github.com/kasimeka/kirizuku) - ADB-only fork of Shizuku-Next focused on stealth, robust startup methods, and power efficiency: Loopback start without Wi-Fi or USB debugging, event-driven hiding, more ergonomic rish implementation, and low-overhead watchdog `GPL-3.0`
+
 ## Dec 05, 2026
 
 ### Audio
