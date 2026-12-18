@@ -10,6 +10,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [Freefall](https://github.com/colonelpanic8/freefall) - Native Android client for OpenAI Skydive with live voice, click-through screen annotations, and Shizuku-powered screen capture and touch input. Requires Skydive access. `MIT`
 
+## Dec 11, 2026
+
+### Vendor-specific / Samsung OneUI
+
+*   [GOAT](https://github.com/lab-ok/galaxy-optimization-advanced-tool) - Galaxy Optimization Advanced Tool: matches text size between Fold cover and main screens, per-app scale, locks refresh rate, force dark mode, turns off Doze and GOS, mutes the forced camera shutter, hides status bar icons. Korean/English. `GPL-3.0`
+
 ## Dec 05, 2026
 
 ### Audio
