@@ -14,6 +14,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [Fold Taskbar Keeper](https://github.com/CasketPizza/FoldTaskbarKeeper) - Keeps Samsung’s native taskbar available with third-party launchers on Galaxy Z Fold devices. Optional Shizuku mode detects Home earlier and checks for One UI Home after unlock. `MIT`
 
+## Dec 14, 2026
+
+### Development utilities
+
+*   [adb-ble](https://github.com/ShubhamJ010/adb-ble) - macOS menu bar app that uses Bluetooth LE and Shizuku to read the clipboard in the background and toggle Wireless Debugging for one-click ADB. It also mounts phone storage in Finder, mirrors and controls the phone screen, and installs APKs from Finder. `MIT`
+
 ## Dec 11, 2026
 
 ### Vendor-specific / Samsung OneUI
