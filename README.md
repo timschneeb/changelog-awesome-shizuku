@@ -26,6 +26,13 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [GOAT](https://github.com/lab-ok/galaxy-optimization-advanced-tool) - Galaxy Optimization Advanced Tool: matches text size between Fold cover and main screens, per-app scale, locks refresh rate, force dark mode, turns off Doze and GOS, mutes the forced camera shutter, hides status bar icons. Korean/English. `GPL-3.0`
 
+## Dec 09, 2026
+
+### File management
+
+*   [MaterialFiles](https://github.com/zhanghai/MaterialFiles) ✨ - Material Design file manager for Android `GPL-3.0`
+    *   [Ordo](https://github.com/BEKO2210/ordo) - MaterialFiles fork with music and video players, an encrypted vault, storage analysis, a 30-day trash and on-device AI file commands; Shizuku or root for protected folders `GPL-3.0`
+
 ## Dec 06, 2026
 
 ### Shizuku implementations
@@ -450,7 +457,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 ### File management
 
-*   [MaterialFiles](https://github.com/zhanghai/MaterialFiles) ✨ - Material Design file manager for Android `GPL-3.0`
 *   [UnscopeMyData](https://github.com/kiyiyip/UnscopeMyData) - Moves app data in and out of scoped storage folders using Shizuku for elevated file access. `GPL-3.0`
 *   [XClean](https://github.com/utopiafar/XClean) - Rule-based cleaner with Normal, Shizuku and Root engines for clearing app junk. `Proprietary`
 
