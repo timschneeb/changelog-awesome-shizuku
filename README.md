@@ -16,6 +16,10 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [Freefall](https://github.com/colonelpanic8/freefall) - Native Android client for OpenAI Skydive with live voice, click-through screen annotations, and Shizuku-powered screen capture and touch input. Requires Skydive access. `MIT`
 
+### Customization
+
+*   [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island) - Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications; optional Shizuku hides system banners and enables silent-mode, brightness and call-hold controls `MIT`
+
 ### Vendor-specific / Samsung OneUI
 
 *   [Fold Taskbar Keeper](https://github.com/CasketPizza/FoldTaskbarKeeper) - Keeps Samsung’s native taskbar available with third-party launchers on Galaxy Z Fold devices. Optional Shizuku mode detects Home earlier and checks for One UI Home after unlock. `MIT`
