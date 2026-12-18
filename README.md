@@ -354,7 +354,7 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 ### Vendor-specific / MIUI
 
-*   [CodecTweaker](https://github.com/Halo0sama/CodecTweaker) - Bluetooth codec fix for Xiaomi HyperOS: restores each earphone's chosen codec and bitrate after A2DP reconnects using Shizuku plus accessibility UI automation. `GPL-3.0`
+*   [CodecTweaker](https://github.com/Halo0sama/CodecTweaker) - Restores each earphone's selected Bluetooth codec and bitrate on Xiaomi HyperOS after reconnect. Shizuku helps onboard new earphones; accessibility automation is an optional fallback and is off by default. `GPL-3.0`
 
 ### Vendor-specific / Other
 
