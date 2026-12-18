@@ -64,7 +64,7 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 ### Games
 
-*   [SolarLanDroid](https://github.com/Team-SolarEngine/solarlandroid) - FNF mod launcher for Android based on Solar Launcher. Manage mods, GameBanana deeplinks, and Material You UI; uses Shizuku for file access on Android 11+. `MIT`
+*   [SolarLanDroid](https://github.com/Team-SolarEngine/solarlandroid) - FNF mod launcher for Android based on Solar Launcher. Manage mods, GameBanana deeplinks, and Material You UI; uses Shizuku for file access on Android 11+. `GPL-3.0`
 
 ### Installer & app stores
 
