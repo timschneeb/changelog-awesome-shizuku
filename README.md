@@ -4,6 +4,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Dec 16, 2026
+
+### AI agents
+
+*   [Freefall](https://github.com/colonelpanic8/freefall) - Native Android client for OpenAI Skydive with live voice, click-through screen annotations, and Shizuku-powered screen capture and touch input. Requires Skydive access. `MIT`
+
 ## Dec 05, 2026
 
 ### Audio
