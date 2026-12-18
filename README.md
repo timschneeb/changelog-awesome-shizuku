@@ -4,6 +4,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Dec 18, 2026
+
+### Audio
+
+*   [VirtuMic](https://github.com/IndiTheo/VirtuMic/releases) - Virtual microphone for Android that allows to spoof microphone audio input. `MIT` [(Source code)](https://gitlab.com/IndiDevs/VirtuMic)
+
 ## Dec 16, 2026
 
 ### AI agents
