@@ -20,6 +20,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [adb-ble](https://github.com/ShubhamJ010/adb-ble) - macOS menu bar app that uses Bluetooth LE and Shizuku to read the clipboard in the background and toggle Wireless Debugging for one-click ADB. It also mounts phone storage in Finder, mirrors and controls the phone screen, and installs APKs from Finder. `MIT`
 
+## Dec 12, 2026
+
+### Communication
+
+*   [Myna Call Recorder](https://github.com/joroizin/myna-call-recorder) - Call recorder that works without root through an accessibility service. With Shizuku it can instead record both sides from the call audio itself. No internet permission. `MIT`
+
 ## Dec 11, 2026
 
 ### Vendor-specific / Samsung OneUI
