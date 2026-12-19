@@ -4,6 +4,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Dec 19, 2026
+
+### AI agents
+
+*   [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Runs Codex CLI natively on Android (10–17, ARM64) with an on-device Skydive-class background VirtualDisplay automation engine, Set-of-Mark vision grounding, 1-tap Shizuku shell bootstrap, and live BYOK multi-model switching. `Apache-2.0`
+
 ## Dec 18, 2026
 
 ### Audio
